@@ -51,7 +51,7 @@ If you prefer to create the database in another location, set the environment va
 
 ```bash
 export JAGEOCODER_DB2_DIR='/usr/local/share/jageocoder/db2'
-install-dictionary <db-file>
+jageocoder install-dictionary <db-file>
 ```
 
 ### Connect to the Jageocoder server
